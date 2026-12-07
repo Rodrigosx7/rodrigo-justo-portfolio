@@ -1,0 +1,103 @@
+{
+    "meta":  {
+                 "title":  "Rodrigo Justo — Portfolio",
+                 "description":  "Portfolio of Rodrigo Justo: development student and design engineer in training. Projects, studies and contact."
+             },
+    "nav":  {
+                "home":  "Home",
+                "about":  "About",
+                "studies":  "Studies",
+                "projects":  "Work",
+                "contact":  "Contact",
+                "menu":  "Menu",
+                "close":  "Close",
+                "available":  "Available",
+                "skip":  "Skip to content",
+                "language":  "Language"
+            },
+    "preloader":  {
+                      "loading":  "Loading experience",
+                      "portfolio":  "Portfolio"
+                  },
+    "hero":  {
+                 "eyebrow":  "Portfolio ©2026",
+                 "available":  "Open to my first role",
+                 "role":  "design engineer in training",
+                 "scroll":  "Scroll to explore",
+                 "based":  "Based in",
+                 "greeting":  "Hi, I\u0027m",
+                 "ctaProjects":  "See projects",
+                 "ctaContact":  "Get in touch"
+             },
+    "about":  {
+                  "label":  "About",
+                  "photo":  "[ your photo here ]",
+                  "title":  "Who",
+                  "titleAccent":  "I am"
+              },
+    "studies":  {
+                    "label":  "Studies",
+                    "title":  "Education",
+                    "titleAccent":  "\u0026 learning",
+                    "inProgress":  "In progress",
+                    "done":  "Completed",
+                    "hint":  "Keep scrolling",
+                    "bg":  "Always learning"
+                },
+    "skills":  {
+                   "label":  "Tools I use"
+               },
+    "projects":  {
+                     "label":  "Work",
+                     "title":  "Selected",
+                     "titleAccent":  "projects",
+                     "view":  "View case"
+                 },
+    "case":  {
+                 "back":  "Back to projects",
+                 "overview":  "Overview",
+                 "role":  "Role",
+                 "stack":  "Stack",
+                 "year":  "Year",
+                 "links":  "Links",
+                 "live":  "Live site",
+                 "repo":  "Source code",
+                 "challenge":  "The challenge",
+                 "solution":  "The solution",
+                 "learnings":  "What I learned",
+                 "next":  "Next project",
+                 "gallery":  "Gallery"
+             },
+    "contact":  {
+                    "label":  "Contact",
+                    "line1":  "Let\u0027s",
+                    "line2":  "talk",
+                    "intro":  "Looking for an intern or junior who cares about every pixel? Send me a message — I reply fast.",
+                    "copy":  "Copy e-mail",
+                    "copied":  "Copied!",
+                    "socials":  "Socials",
+                    "form":  {
+                                 "name":  "Your name",
+                                 "email":  "Your e-mail",
+                                 "message":  "Your message",
+                                 "send":  "Send message",
+                                 "sending":  "Sending…",
+                                 "success":  "Message sent! I\u0027ll get back to you soon.",
+                                 "error":  "Something went wrong. Try again or reach me by e-mail.",
+                                 "notConfigured":  "The form isn\u0027t set up yet. Reach me by e-mail in the meantime.",
+                                 "errors":  {
+                                                "name":  "Type your name (at least 2 letters)",
+                                                "email":  "Type a valid e-mail",
+                                                "message":  "Tell me a bit more (at least 10 characters)"
+                                            }
+                             }
+                },
+    "footer":  {
+                   "thanks":  "Thanks for making it this far.",
+                   "top":  "Back to top",
+                   "made":  "Built with Next.js \u0026 Tailwind",
+                   "local":  "Local time",
+                   "nav":  "Navigation",
+                   "rights":  "All rights reserved"
+               }
+}

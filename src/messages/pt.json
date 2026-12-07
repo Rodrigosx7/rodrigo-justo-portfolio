@@ -1,0 +1,103 @@
+{
+    "meta":  {
+                 "title":  "Rodrigo Justo — Portfólio",
+                 "description":  "Portfólio de Rodrigo Justo: estudante de desenvolvimento e design engineer em formação. Projetos, estudos e contato."
+             },
+    "nav":  {
+                "home":  "Início",
+                "about":  "Sobre",
+                "studies":  "Estudos",
+                "projects":  "Projetos",
+                "contact":  "Contato",
+                "menu":  "Menu",
+                "close":  "Fechar",
+                "available":  "Disponível",
+                "skip":  "Pular para o conteúdo",
+                "language":  "Idioma"
+            },
+    "preloader":  {
+                      "loading":  "Carregando experiência",
+                      "portfolio":  "Portfólio"
+                  },
+    "hero":  {
+                 "eyebrow":  "Portfólio ©2026",
+                 "available":  "Aberto à primeira vaga",
+                 "role":  "design engineer em formação",
+                 "scroll":  "Role para explorar",
+                 "based":  "Baseado em",
+                 "greeting":  "Olá, eu sou",
+                 "ctaProjects":  "Ver projetos",
+                 "ctaContact":  "Falar comigo"
+             },
+    "about":  {
+                  "label":  "Sobre",
+                  "photo":  "[ sua foto aqui ]",
+                  "title":  "Quem",
+                  "titleAccent":  "sou eu"
+              },
+    "studies":  {
+                    "label":  "Estudos",
+                    "title":  "Formação",
+                    "titleAccent":  "\u0026 aprendizado",
+                    "inProgress":  "Em andamento",
+                    "done":  "Concluído",
+                    "hint":  "Continue rolando",
+                    "bg":  "Aprendendo sempre"
+                },
+    "skills":  {
+                   "label":  "Ferramentas que uso"
+               },
+    "projects":  {
+                     "label":  "Projetos",
+                     "title":  "Projetos",
+                     "titleAccent":  "selecionados",
+                     "view":  "Ver case"
+                 },
+    "case":  {
+                 "back":  "Voltar aos projetos",
+                 "overview":  "Visão geral",
+                 "role":  "Papel",
+                 "stack":  "Stack",
+                 "year":  "Ano",
+                 "links":  "Links",
+                 "live":  "Ver online",
+                 "repo":  "Código-fonte",
+                 "challenge":  "O desafio",
+                 "solution":  "A solução",
+                 "learnings":  "O que aprendi",
+                 "next":  "Próximo projeto",
+                 "gallery":  "Galeria"
+             },
+    "contact":  {
+                    "label":  "Contato",
+                    "line1":  "Vamos",
+                    "line2":  "conversar",
+                    "intro":  "Procurando um estagiário ou júnior que se importa com cada pixel? Me mande uma mensagem — respondo rápido.",
+                    "copy":  "Copiar e-mail",
+                    "copied":  "Copiado!",
+                    "socials":  "Redes",
+                    "form":  {
+                                 "name":  "Seu nome",
+                                 "email":  "Seu e-mail",
+                                 "message":  "Sua mensagem",
+                                 "send":  "Enviar mensagem",
+                                 "sending":  "Enviando…",
+                                 "success":  "Mensagem enviada! Respondo em breve.",
+                                 "error":  "Algo deu errado. Tente de novo ou me chame por e-mail.",
+                                 "notConfigured":  "O formulário ainda não está configurado. Me chame por e-mail enquanto isso.",
+                                 "errors":  {
+                                                "name":  "Digite seu nome (mínimo 2 letras)",
+                                                "email":  "Digite um e-mail válido",
+                                                "message":  "Conte um pouco mais (mínimo 10 caracteres)"
+                                            }
+                             }
+                },
+    "footer":  {
+                   "thanks":  "Obrigado por chegar até aqui.",
+                   "top":  "Voltar ao topo",
+                   "made":  "Feito com Next.js \u0026 Tailwind",
+                   "local":  "Hora local",
+                   "nav":  "Navegação",
+                   "rights":  "Todos os direitos reservados"
+               }
+}
